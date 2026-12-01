@@ -43,10 +43,14 @@ do{
         "4.Exit"
     ));
     switch(choice){
-        case 1:let amount=Number(prompt("Enter Deposite amount :-"));
+        case 1:{let amount=Number(prompt("Enter Deposite amount :-"));
         bank.deposit(amount);
-        break;
-        case 2:let amoun=Number(prompt("Enter withdraw amount :-"));
-        bank.withdraw(amoun);
+        break;}
+        case 2:{let amount=Number(prompt("Enter withdraw amount :-"));
+        bank.withdraw(amount);
+        break;}
+        case 3:{
+            console.log(bank.getBalance(j))
+        }
     }
 }while(choice<4)

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interactive FAQ</title>
+<style>
+body{font-family:Arial,sans-serif;margin:30px}.faq{max-width:700px;margin:auto}
+.question{padding:14px;background:#eee;cursor:pointer;margin-top:10px}
+.question:hover{color:royalblue}.answer{display:none;padding:12px;border:1px solid #ddd}
+.question.active{background:#dceeff}.answer input{padding:8px;width:80%}
+</style>
+</head>
+<body><main class="faq"><h1>Interactive FAQ</h1>
+<div class="item"><div class="question">What is HTML?</div><div class="answer">HTML structures web pages.</div></div>
+<div class="item"><div class="question">What is JavaScript?</div><div class="answer">JavaScript adds interactivity.</div></div>
+<div class="item"><div class="question">What is CSS?<input placeholder="Focus on this input"></div><div class="answer">CSS styles web pages.</div></div>
+<div class="item"><div class="question">What is DOM?</div><div class="answer">DOM represents the document as objects.</div></div>
+</main><script src="q3.js"></script></body></html>

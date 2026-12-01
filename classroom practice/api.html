@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>API Calling</title>
+</head>
+<body>
+
+    <h2>API Data</h2>
+
+    <button onclick="getdata()">Get Data</button>
+
+    <table border="1" cellpadding="10">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>City</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody id="tbody"></tbody>
+    </table>
+
+    <script>
+
+        async function getdata() {
+            try {
+                let res = await fetch(
+                    "https://jsonplaceholder.typicode.com/users"
+                );
+
+                let data = await res.json();
+
+                console.log(data);
+
+                let body = document.getElementById("tbody");
+                body.innerHTML = "";
+
+                data.forEach(element => {
+
+                    let tr = document.createElement("tr");
+
+                    tr.id = "tr" + element.id;
+
+                    tr.innerHTML = `
+                        <td>${element.id}</td>
+                        <td>${element.name}</td>
+                        <td>${element.email}</td>
+                        <td>${element.address.city}</td>
+                        <td>
+                            <button type="button"
+                            onclick="deletedata(${element.id})">
+                            Delete</button>
+                        </td>
+                    `;
+
+                    body.appendChild(tr);
+
+                });
+
+            }
+            catch(error) {
+                console.log(error);
+            }
+        }
+
+        function deletedata(id) {
+            try {
+                alert(id);
+
+                let tr = document.getElementById("tr" + id);
+                tr.remove();
+
+            }
+            catch(error) {
+                console.log(error);
+            }
+        }
+
+    </script>
+
+</body>
+</html>

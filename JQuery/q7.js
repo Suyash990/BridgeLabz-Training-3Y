@@ -1,0 +1,3 @@
+const search=document.getElementById("search"),courses=[...document.querySelectorAll(".course")],count=document.getElementById("count");
+function filter(){let term=search.value.toLowerCase();let total=0;courses.forEach(c=>{let matched=c.textContent.toLowerCase().includes(term);c.classList.toggle("hidden",!matched);c.classList.toggle("match",!!term&&matched);total+=matched?1:0});count.textContent=total+" matching course(s)"; }
+search.addEventListener("keyup",filter);document.getElementById("clear").addEventListener("click",()=>{search.value="";filter()});filter();
