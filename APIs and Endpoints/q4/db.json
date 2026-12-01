@@ -1,0 +1,68 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Asha"
+    },
+    {
+      "id": 2,
+      "name": "Dev"
+    },
+    {
+      "id": 3,
+      "name": "Ishaan"
+    },
+    {
+      "id": 4,
+      "name": "Maya"
+    },
+    {
+      "id": 5,
+      "name": "Nikhil"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "total": 1200
+    },
+    {
+      "id": 2,
+      "total": 800
+    },
+    {
+      "id": 3,
+      "total": 400
+    },
+    {
+      "id": 4,
+      "total": 2500
+    },
+    {
+      "id": 5,
+      "total": 700
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Bag"
+    },
+    {
+      "id": 2,
+      "name": "Shoes"
+    },
+    {
+      "id": 3,
+      "name": "Watch"
+    },
+    {
+      "id": 4,
+      "name": "Phone"
+    },
+    {
+      "id": 5,
+      "name": "Book"
+    }
+  ]
+}

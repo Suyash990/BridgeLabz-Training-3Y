@@ -1,0 +1,4 @@
+const API = "http://localhost:3001/products";
+function renderProducts(products){const results=$("#results");results.empty();if(!products.length){results.html('<p class="text-muted">No products found</p>');return;}products.forEach(p=>results.append(`<div class="col-sm-6 col-lg-4"><div class="card h-100"><img src="${p.image}" class="card-img-top" alt="${p.name}" style="height:220px;object-fit:cover"><div class="card-body"><h5 class="card-title">${p.name}</h5><p class="card-text">₹${Number(p.price).toLocaleString('en-IN')}</p></div></div></div>`));}
+function searchProducts(value){$("#loading").prop("hidden",false);$.ajax({url:API,data:{q:value},dataType:"json"}).done(renderProducts).fail(()=>$("#results").html('<p class="text-danger">Unable to load products.</p>')).always(()=>$("#loading").prop("hidden",true));}
+$(function(){searchProducts("");$("#search").on("input",function(){searchProducts($(this).val());});});
