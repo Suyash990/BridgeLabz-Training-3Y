@@ -1,0 +1,1 @@
+:root { --bs-primary: #7057c8; --bs-font-sans-serif: 'Poppins', sans-serif; } body { font-family: var(--bs-font-sans-serif); background: #f8f6ff; } .btn-primary { background-color: var(--bs-primary); border-color: var(--bs-primary); } .badge { background: var(--bs-primary); }

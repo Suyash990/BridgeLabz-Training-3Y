@@ -1,0 +1,1 @@
+.plan { transition: box-shadow .25s, transform .25s; } .plan:hover { box-shadow: 0 1rem 2rem rgba(0,0,0,.15); transform: translateY(-4px); }
